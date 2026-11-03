@@ -30,25 +30,30 @@ The main result is strong for this data. Comparing each person with themselves g
 
 ### Understandability: think-aloud
 
-✏️ **To complete after running the think-aloud ([#9](https://github.com/rgup0018/assignment-2-data3406/issues/9)), about 300 words. Do not submit this section with invented results.**
+**What I did.** I ran a think-aloud with **one participant** who had not seen the project before. She read Sections 1, 9–11 and 15 of the product notebook and said out loud what she was looking at and thinking, while I took notes and did not explain anything. Before she started I gave a short spoken brief (the driving question and the instruction to think aloud). She then did four tasks, one at a time:
 
-**Protocol (prepared 31 Oct 2026).** One or two participants who have not seen the project (classmates from the Week 12 lab, or a friend). Each session takes 10–15 minutes. The participant reads Sections 1, 9–11 and 15 of the product notebook on screen and *thinks aloud*. I do not explain anything; I note where they hesitate, misread or ask questions. Tasks:
-
-1. "From Figure 2, does person 1644430081 reach 7,000 steps on most days? How sure can we be?" (Tests the hollow vs filled dots and the interval.)
-2. "From Figure 3, what usually happens to long inactive time on goal days?" (Tests the arrow direction and colours.)
-3. "From Figure 4, are people inactive for less time *in total* on goal days?" (Tests the main finding; the correct answer is *no, only slightly*.)
+1. "From Figure 2, does person 1644430081 reach 7,000 steps on most days? How sure can we be?"
+2. "From Figure 3, what usually happens to long inactive time on goal days?"
+3. "From Figure 4, are people inactive for less time *in total* on goal days?"
 4. "In one sentence, what is the answer to the driving question?"
 
-**Observations** ✏️
+Afterwards I asked what was most confusing and what would make the notebook clearer.
 
-| Task | What the participant said or did | Problem? | Change made (commit) |
+**Observations**
+
+| Task | What the participant did | Problem? | Change made |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1. Figure 2 | Answered correctly: yes, but not clearly, because the dot is hollow and its interval crosses 50% | No | – |
+| 2. Figure 3 | Answered correctly: long inactive time goes down on goal days for 18 of 21 people | No | – |
+| 3. Figure 4 | Answered correctly: total inactive time falls only slightly, because it is broken into shorter spells | No | – |
+| 4. One-sentence answer | Answered correctly: most people reach 7,000 steps on most days, and on those days they break up their sitting | No | – |
+| Debrief | Was not confused and found the notebook self-explanatory, but said **a longer brief would be better** | Minor | Expanded the "Answer in brief" in Section 1 ([`558baf6`](https://github.com/rgup0018/assignment-2-data3406/commit/558baf69b33221e74ec98a4cdf445c6d5590ab42)) |
 
-**Key observations and what I changed** ✏️ *Write 1–2 paragraphs here.*
+**Key observations.** The participant answered all four tasks correctly and was not confused, which suggests the visual encodings work without explanation. She read the filled vs hollow dots in Figure 2 as clear vs uncertain verdicts, and the arrow direction in Figure 3 as a decrease. Most importantly, she read the counter-intuitive main finding from Figure 4 correctly: goal days do *not* have much less inactivity in total. That is the result a reader is most likely to get wrong, so the "What to see" notes and the consistent colours (blue for goal days, orange for days below 7,000) seem to be doing their job.
+
+Her one suggestion was a longer brief. At the start of the session, the brief was the driving question plus a one-paragraph answer, and terms such as *valid day* and *long period of inactivity* were only defined in Section 2. In response, the "Answer in brief" now defines both terms, gives the Part A and Part B results separately, explains the colour coding used in every figure, and states the main caveat ([`558baf6`](https://github.com/rgup0018/assignment-2-data3406/commit/558baf69b33221e74ec98a4cdf445c6d5590ab42), [#9](https://github.com/rgup0018/assignment-2-data3406/issues/9)).
+
+**Limitations of this evaluation.** There was only one participant, and the tasks pointed her to specific figures. So the session tested whether the figures can be *read*, not whether a reader can *find* the answer unaided, and it did not cover Sections 5–8 or the code. With more time I would test two or three people, including a DATA3406 student, and add an open-ended task such as "find out whether the results depend on the definitions".
 
 ## Reference
 Salas, E., Sims, D. E., & Burke, C. S. (2005). Is there a "Big Five" in teamwork? *Small Group Research, 36*(5), 555–599. https://doi.org/10.1177/1046496405277134

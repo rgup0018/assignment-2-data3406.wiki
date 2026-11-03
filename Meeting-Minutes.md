@@ -88,19 +88,22 @@
 
 ---
 
-## Meeting 4 (2 Nov 2026, planned): final review
+## Meeting 4 (3 Nov 2026): final review
 
-- **Time:** ✏️ *date and time*
+- **Time:** Tuesday 3 Nov 2026 (Week 13, deadline day)
 - **Present:** Ritishka Gupta · **Minutes:** Ritishka Gupta
+
+**Scrum report**
 
 | Member | Work done | Work planned | Problems |
 |---|---|---|---|
-| Ritishka Gupta | ✏️ *think-aloud results and revisions ([#9](https://github.com/rgup0018/assignment-2-data3406/issues/9)); reflection ([#10](https://github.com/rgup0018/assignment-2-data3406/issues/10))* | Week 13 demo; archive the repo ([#11](https://github.com/rgup0018/assignment-2-data3406/issues/11)) | ✏️ |
+| Ritishka Gupta | Think-aloud with one participant ([#9](https://github.com/rgup0018/assignment-2-data3406/issues/9)): all four tasks answered correctly; one suggestion, a longer brief. Notebook brief expanded ([`558baf6`](https://github.com/rgup0018/assignment-2-data3406/commit/558baf69b33221e74ec98a4cdf445c6d5590ab42)). Reflection and think-aloud write-up completed ([#10](https://github.com/rgup0018/assignment-2-data3406/issues/10)) | Final check, Week 13 demo, archive the repo ([#11](https://github.com/rgup0018/assignment-2-data3406/issues/11)) | Only one think-aloud participant was available before the deadline |
 
-**Decisions:** ✏️
+**Discussion of the scrum reports**
+- The participant read every figure correctly, including the main finding in Figure 4, so the figures were not changed. The only change is the longer brief in Section 1 ([#9](https://github.com/rgup0018/assignment-2-data3406/issues/9)).
 
-**All team members agree with these minutes:** ✏️
+**Decisions**
+- Close [#9](https://github.com/rgup0018/assignment-2-data3406/issues/9) and [#10](https://github.com/rgup0018/assignment-2-data3406/issues/10) with links to `558baf6` and the Group Reflection page.
+- Archive the repository after the final check and submit its URL on Canvas ([#11](https://github.com/rgup0018/assignment-2-data3406/issues/11)).
 
----
-
-✏️ *Lab sessions: if you discussed the project with your tutor or classmates in the Week 7, 9, 11 or 12 labs, add a short entry for each one here in the same format, with the date and what was agreed.*
+**All team members agree with these minutes:** Ritishka Gupta ✔
